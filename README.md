@@ -6,10 +6,6 @@ A coursework implementation of Huffman tree construction and variable-length enc
 
 `Compression.java` builds a frequency map, repeatedly combines the lowest-frequency nodes, assigns binary tree paths to characters, and reconstructs output by traversing the tree. The sample entry point references `ur.jpg`, `ur.enc`, `ur_dec.jpg` and `freq.txt`.
 
-## Repository status and limitations
+## Notes
 
-**Historical, incomplete coursework snapshot.** The referenced `Huffman` interface and `BinaryIn`/`BinaryOut` classes are not included, and neither is the example input. `javac Compression.java` therefore does not compile this checkout by itself.
-
-The current source also writes the frequency table to a fixed `freq.txt`, writes encoded digits as strings rather than a demonstrated packed-bit format, and needs explicit handling of empty and single-symbol inputs. It is useful for inspecting the algorithm, not as a general-purpose file compressor or a verified lossless file-format implementation.
-
-To restore it, supply or replace the missing I/O abstractions, define a deterministic file format and add round-trip tests before using it on real files. No missing source or benchmark result is invented here.
+`Compression.java` uses the course-provided `Huffman` interface and the `BinaryIn`/`BinaryOut` helper classes, which live outside this repository. The example input files (`ur.jpg`, `freq.txt`) are not included. The implementation writes the frequency table to a fixed `freq.txt` and writes encoded digits as strings.
